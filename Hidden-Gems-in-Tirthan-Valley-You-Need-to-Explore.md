@@ -1,0 +1,24 @@
+<p style="text-align: justify;">Tirthan Valley is, in fact, a paradise situated in the backdrop of Himachal Pradesh. Known for its beautiful terrain and serene environment, it is one of the places that has not been flooded with tourists. While Tirthan Valley has the most visited tourist attractions in the interiors, it has lots more than what visitors can see.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">These off the beaten path destinations allow you to appreciate the beauty of nature and discover social aspects of this valley. Exploring these treasures is best done by staying in a&nbsp;<strong><a href="https://khwaabgaah.com/">Tirthan Valley homestay</a></strong><strong>.&nbsp;</strong>While staying at an ordinary hotel where you&rsquo;re just another guest coming to Tirthan Valley, the homestay helps to dive deeper and get to know the locals of the area. And now let&rsquo;s look at some of the lesser-known attractions in Tirthan Valley to understand why they should be on your bucket list.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: center;"><img src="https://img1.wsimg.com/isteam/ip/0b5af4c5-8eb0-4231-a252-9ae4982b801d/IMG_0269%202.JPG/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:365,h:486.6666666666667,cg:true" alt="" width="400" /></p>
+<h2 style="text-align: justify;">Serolsar Lake</h2>
+<p style="text-align: justify;">A small lake is called Serolsar lake which is small water body and surrounded by thick forest. Unlike other attractions, it is not very popular, so those who prefer to be alone will find a good place for that here. The only way to get to the lake is by walking through pathways that will give an excellent view of the valley.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">It is even fun just to travel, and the sound of birds and leaves provides a soothing effect. When you get there, the lake is stunning, and looking at its clear water will indeed amaze you. For the same reason, if you are staying in a&nbsp;<strong><a href="https://khwaabgaah.com/">h</a></strong><strong><a href="https://khwaabgaah.com/">omestay in Tirthan Valley</a></strong>&nbsp;nearby, you can visit Serolsar Lake in the morning, before the hordes of tourists arrive.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<h2 style="text-align: justify;">Gushaini</h2>
+<p style="text-align: justify;">Gushaini is a small village and is famous with the title of &lsquo;Trout Fishing Capital&rsquo; of Himachal Pradesh. If you are an angler or you simply wish to spend your time fishing on the river, it is among the<strong>&nbsp;best places to stay in Tirthan Valley.</strong>&nbsp;Tirthan river passes through this village and there are several places to catch fishes and to enjoy the picnics.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">It is also a hub for treks to Great Himalayan National Park and other nearby areas. If you are in Tirthan valley in Gushaini, a&nbsp;<strong>veg homestay Tirthan Valley</strong>&nbsp;means that you can taste local food while traveling. The cool and serene nature of the place and the friendly people are enough reasons why this place is a fitting place for any tourist.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: center;"><img src="https://img1.wsimg.com/isteam/ip/0b5af4c5-8eb0-4231-a252-9ae4982b801d/2Y4A3842%202.JPG/:/cr=t:5.57%25,l:0%25,w:100%25,h:88.85%25/rs=w:365,h:486.6666666666667,cg:true" alt="" width="407" height="539" /></p>
+<h2 style="text-align: justify;">Chehni Kothi</h2>
+<p style="text-align: justify;">Chehni Kothi is an ancient tower in the village of the same name. This historical piece of architecture is made of stones and wood, which shows how marvelous the architecture of the area was. Access to Chehni Kothi requires a little trekking, which is beautiful and quite amusing.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">The village itself is beautiful, clad with Himachali houses and the valley view is magnificent. Visiting the Chehni Kothi&nbsp;<strong>Homestays in Tirthan Valley</strong>&nbsp;to enable you to interact with the locals as you visit this heritage centre.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<h2 style="text-align: justify;">Conclusion</h2>
+<p style="text-align: justify;">Tirthan Valley has many unexplored areas that tourists and visitors can come across. Also, from the beautiful Serolsar Lake to the Chehni Kothi palace-cum-school, these destinations have things that are not found in most exciting places. To get deeper with the valley one can try out Khwaabgaah, one of the<strong>&nbsp;best homestays in Tirthan Valley</strong>. Here, you will get cozy, capture the homely feel and get a perfect start to your Tirthan explorations. Do not let your trip to be boring by not visiting these amazing marvels.</p>
+<p style="text-align: justify;">&nbsp;</p>
